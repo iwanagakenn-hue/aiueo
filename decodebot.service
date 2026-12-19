@@ -1,0 +1,15 @@
+﻿[Unit]
+Description=Discord Decode Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/aiueo
+ExecStart=/usr/bin/python3 -u bot.py
+Restart=always
+RestartSec=5
+User=YOUR_USER
+
+[Install]
+WantedBy=multi-user.target
